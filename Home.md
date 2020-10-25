@@ -9,3 +9,4 @@ El equipo está compuesto por:
 * **src/resources**: Contiene el fichero de salida en csv y el driver de Selenium para Chrome
 * **src/scraper**: Contiene los .py usados para conseguir la funcionalidad. El punto de entrada es **handler.py**
 * **src/test**: Test de la aplicación
+* **doc/respuestas.pdf**: Las respuestas de la práctica
