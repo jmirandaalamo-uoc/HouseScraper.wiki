@@ -10,3 +10,6 @@ El equipo está compuesto por:
 * **src/scraper**: Contiene los .py usados para conseguir la funcionalidad. El punto de entrada es **handler.py**
 * **src/test**: Test de la aplicación
 * **doc/respuestas.pdf**: Las respuestas de la práctica
+
+# Enlace de Zeonodo del dataset
+* https://zenodo.org/record/4242841
